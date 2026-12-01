@@ -9,7 +9,8 @@
             "request": "launch",
             "name": "Open login.html",
             "url": "http://localhost:3000/login.html",
-            "webRoot": "${workspaceFolder}"
+            "webRoot": "${workspaceFolder}",
+            "preLaunchTask": "Start CampMap server"
         }
     ]
 }
